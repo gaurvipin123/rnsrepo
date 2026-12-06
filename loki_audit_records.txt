@@ -1,0 +1,2651 @@
+[
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T17:03:08.46608768Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0c3990b1-38e2-4f81-8e3f-adc85d2ecb38",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-d6926632-ac59-45da-b351-566bdc9afebe",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "6830966c-fca7-4cf0-bac1-8a74a0da12e5",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T17:03:08.441928991Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0c3990b1-38e2-4f81-8e3f-adc85d2ecb38",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000047-7ca1dfd7-943e-40ca-82ea-3304602ad742",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "30247bc7-e78d-456b-b970-a87180e7826a",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": false,
+		"eventCreated": "2026-12-04T17:02:28.704186Z",
+		"severity": "warning",
+		"message": "Read Akeyless Configuration",
+		"service": "kylo",
+		"details": {
+			"errorMessage": "CSM disabled"
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"cust": {
+				"client_id": "17771cf2-f80b-4eb5-a19b-a2d0032179c3"
+			},
+			"iss": "kylo",
+			"jti": "8aed546b-60fd-4ce9-aece-cb4e039dda38",
+			"sub": "local|e9841ca2-c5f9-4156-bb06-3673d0db5b8e"
+		},
+		"requestId": "d1073710-b3c1-4e21-945c-d989d8e9923e",
+		"client_ip": "10.152.22.5",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "8b06d730-751e-4e42-b607-14c6e2244043",
+		"service_name": "platform"
+	},
+	{
+		"success": false,
+		"eventCreated": "2026-12-04T17:02:28.582648Z",
+		"severity": "warning",
+		"message": "Read Akeyless Configuration",
+		"service": "kylo",
+		"details": {
+			"errorMessage": "CSM disabled"
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"cust": {
+				"client_id": "17771cf2-f80b-4eb5-a19b-a2d0032179c3"
+			},
+			"iss": "kylo",
+			"jti": "8aed546b-60fd-4ce9-aece-cb4e039dda38",
+			"sub": "local|e9841ca2-c5f9-4156-bb06-3673d0db5b8e"
+		},
+		"requestId": "593925ad-0444-4181-b622-fa66b02f56f9",
+		"client_ip": "10.152.22.5",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "ab49e488-e915-475e-8e34-588bd072e446",
+		"service_name": "platform"
+	},
+	{
+		"success": false,
+		"eventCreated": "2026-12-04T17:02:28.217114Z",
+		"severity": "warning",
+		"message": "Read Akeyless Configuration",
+		"service": "kylo",
+		"details": {
+			"errorMessage": "CSM disabled"
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"cust": {
+				"client_id": "17771cf2-f80b-4eb5-a19b-a2d0032179c3"
+			},
+			"iss": "kylo",
+			"jti": "8aed546b-60fd-4ce9-aece-cb4e039dda38",
+			"sub": "local|e9841ca2-c5f9-4156-bb06-3673d0db5b8e"
+		},
+		"requestId": "13d6241f-fca2-499b-9320-397af55dafb8",
+		"client_ip": "10.152.22.5",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "58d5b4b8-4a7c-475b-9e2f-75d207dfcf73",
+		"service_name": "platform"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T17:02:07.59955036Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "b5ff1d39-3927-4487-9563-2f9f93dbf5e3",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-03bb227b-f43f-4687-90e8-e1e24bc96cb3",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "f8d863dd-e18a-4089-92ae-90f8840dff35",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T17:02:07.593469626Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "b5ff1d39-3927-4487-9563-2f9f93dbf5e3",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000046-97f59d90-5240-497d-a9f4-635022123157",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "302c7d98-2b27-4c46-99e4-83184b4a52c8",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T17:01:45.857608Z",
+		"severity": "info",
+		"message": "Create Token",
+		"service": "kylo",
+		"details": {
+			"auth_domain": "",
+			"client_id": "17771cf2-f80b-4eb5-a19b-a2d0032179c3",
+			"client_name": "web-ui",
+			"client_type": "public",
+			"connection": "local_account",
+			"domain": "",
+			"domain_id": "",
+			"grant_type": "refresh_token",
+			"label": [
+				"web-ui"
+			],
+			"refresh_token_counts": {
+				"labels": {
+					"web-ui": 1
+				},
+				"no_label": 0,
+				"total": 1
+			},
+			"refresh_token_id": "b7897502-ec7e-4f26-92d9-253d4b27356d",
+			"renew_refresh_token": true,
+			"user_id": "local|e9841ca2-c5f9-4156-bb06-3673d0db5b8e",
+			"username": "admin"
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"cust": {
+				"client_id": "17771cf2-f80b-4eb5-a19b-a2d0032179c3"
+			},
+			"iss": "kylo",
+			"jti": "2aca81a4-61ac-43a2-a30a-2a1225aa3e52",
+			"sub": "local|e9841ca2-c5f9-4156-bb06-3673d0db5b8e"
+		},
+		"requestId": "81d55762-4164-444e-a079-d964576b2735",
+		"client_ip": "10.152.22.5",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "0ba51293-5352-49d9-963b-5eed2e28fdf9",
+		"service_name": "platform"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T17:01:07.63745203Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "b5ff1d39-3927-4487-9563-2f9f93dbf5e3",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-f98f4d35-a7f1-4951-8c57-43ad48cea69b",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "943f87be-9a6d-4550-8d94-9ea589b5e32d",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T17:01:07.631190853Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "b5ff1d39-3927-4487-9563-2f9f93dbf5e3",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000045-79b64ec2-f334-4e6a-8d65-eae2bf5da53d",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "068748ee-2de0-46a8-adcb-6a84b5ca25a1",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T17:00:10.256872732Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "b5ff1d39-3927-4487-9563-2f9f93dbf5e3",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-4c0ff037-528d-422c-8346-d15d04d2f497",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "c18b3f3f-b25c-4795-89b6-07a6eb482cad",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T17:00:10.250725934Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "b5ff1d39-3927-4487-9563-2f9f93dbf5e3",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000044-45028c0f-0a38-44c7-8032-6e0d328a790c",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "3264baf6-c820-4e7c-877b-daf08905328d",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:59:07.539787627Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "b5ff1d39-3927-4487-9563-2f9f93dbf5e3",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-99cc63bd-82a6-4172-a150-5838384a2330",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "30385d97-839f-4a20-a5d1-c22572a73b04",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:59:07.533499948Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "b5ff1d39-3927-4487-9563-2f9f93dbf5e3",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000043-a031d9d2-6945-40dd-bf16-d5af79934c20",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "9da8f1a1-b160-4886-acaf-5136054a788a",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:58:35.94818Z",
+		"severity": "info",
+		"message": "Create Token",
+		"service": "kylo",
+		"details": {
+			"auth_domain": "",
+			"client_id": "17771cf2-f80b-4eb5-a19b-a2d0032179c3",
+			"client_name": "web-ui",
+			"client_type": "public",
+			"connection": "local_account",
+			"domain": "",
+			"domain_id": "",
+			"grant_type": "password",
+			"label": [
+				"web-ui"
+			],
+			"refresh_token_counts": {
+				"labels": {
+					"web-ui": 1
+				},
+				"no_label": 0,
+				"total": 1
+			},
+			"refresh_token_id": "b7897502-ec7e-4f26-92d9-253d4b27356d",
+			"renew_refresh_token": false,
+			"user_id": "local|e9841ca2-c5f9-4156-bb06-3673d0db5b8e",
+			"username": "admin"
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"cust": {
+				"client_id": "17771cf2-f80b-4eb5-a19b-a2d0032179c3"
+			},
+			"iss": "kylo",
+			"jti": "d2244c8f-11e4-4a15-90fa-cf66b9febbd0",
+			"sub": "local|e9841ca2-c5f9-4156-bb06-3673d0db5b8e"
+		},
+		"requestId": "9a8d1d45-4d2c-431b-90e5-560a013e4e7d",
+		"client_ip": "10.152.22.5",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "44ad2d52-2e4b-41c0-8d4a-2663dfc47089",
+		"service_name": "platform"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:58:07.585498626Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "b5ff1d39-3927-4487-9563-2f9f93dbf5e3",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000009-7e094cd5-7ba1-425a-82b8-4c7dcc6edf57",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "b7956246-eedb-462d-9237-ef67524a2ead",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:58:07.559788328Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "b5ff1d39-3927-4487-9563-2f9f93dbf5e3",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000030-b8aec517-3c93-442f-83de-451b769963cb",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "1c2e0ce3-a972-4f99-9eb1-01ec297ce648",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:57:08.397778768Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "1cb0e8fb-a5f5-4fc4-998d-9bc733c67e1b",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000009-33401263-52c2-4b5e-b756-db7341e9e6ff",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "d47a0ec4-31da-4b36-b596-b6de0e297557",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:57:08.39100834Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "1cb0e8fb-a5f5-4fc4-998d-9bc733c67e1b",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000029-d195d452-a96e-41dd-959d-a639947ffa35",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "ff1b5271-9016-499d-abf9-e34f379b50b9",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:56:07.581824957Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "1cb0e8fb-a5f5-4fc4-998d-9bc733c67e1b",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000009-66ff3800-7c22-484c-ad5d-e7a68e3d5785",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "854c29aa-4044-4ad6-b656-96be99e4f537",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:56:07.574025813Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "1cb0e8fb-a5f5-4fc4-998d-9bc733c67e1b",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000008-1b8583da-b1db-4cdf-8877-9fc9089cd74b",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "b0527455-d1a0-4dbe-8ab3-929329ad01fe",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:55:07.578761949Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "1cb0e8fb-a5f5-4fc4-998d-9bc733c67e1b",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-3b987e22-31f3-492b-af4a-efaccf4c3dd3",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "a2b45f70-062a-463f-9782-d08cb94f817d",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:55:07.57248523Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "1cb0e8fb-a5f5-4fc4-998d-9bc733c67e1b",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000042-2eb5a288-9d4b-44aa-b23c-f1e578f1e9b4",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "0295ddb9-ac80-4d3f-a220-3a28a812f36c",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:54:08.416041978Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "1cb0e8fb-a5f5-4fc4-998d-9bc733c67e1b",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-1cda75de-0532-4a7a-9451-1be678d6fc9b",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "cabdda7f-2be5-4875-862d-387293b08aef",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:54:08.410190805Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "1cb0e8fb-a5f5-4fc4-998d-9bc733c67e1b",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000041-fc1392c4-bf7a-4170-80f9-78a9f9fbd449",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "0f030c75-85c1-4d18-a199-8dd4a4da716a",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:53:07.569675193Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "1cb0e8fb-a5f5-4fc4-998d-9bc733c67e1b",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-2d4beb31-c635-4a8e-accc-ba2554b00fbc",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "0574f272-de9f-4dd5-bfec-2b19fa21dd3c",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:53:07.556514689Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "1cb0e8fb-a5f5-4fc4-998d-9bc733c67e1b",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000040-a8648e5c-4d41-47ec-b376-b020c8ce0d30",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "56d202ee-57ce-4498-bc49-30daf73fe32b",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:52:07.635320487Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "d79f84fc-5e84-49b2-850d-e792b29e0c0c",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-ff083687-483a-4e18-a246-84537780c954",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "dab3820e-939f-4c3e-8a5e-5ba4ed78cc56",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:52:07.627881338Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "d79f84fc-5e84-49b2-850d-e792b29e0c0c",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000039-321cc261-047b-4d1c-8aa7-fe7b191eddaf",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "96aaec09-a071-4d78-921f-4eeb25fdd35c",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:51:08.357236766Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "d79f84fc-5e84-49b2-850d-e792b29e0c0c",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-151f06d6-2578-4c7c-be5e-586bfdef3505",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "aada52df-74fd-48b3-ba79-ed9487c37ba7",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:51:08.348639994Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "d79f84fc-5e84-49b2-850d-e792b29e0c0c",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000038-7599bacd-853c-4bcc-9410-f425d3275171",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "2cb8978e-5a35-4c63-b134-6b73545de243",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:50:07.596656566Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "d79f84fc-5e84-49b2-850d-e792b29e0c0c",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000007-63a662a8-b66b-4c09-a448-441a0dcacad4",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "78cb247f-d851-4ff4-ae5d-07c0966cfc82",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:50:07.589059728Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "d79f84fc-5e84-49b2-850d-e792b29e0c0c",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000028-b66f4f3e-bcff-4b74-bea6-d605e1541361",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "583d2ef0-b445-4726-983a-fbea7c7b8b56",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:49:34.932732746Z",
+		"severity": "info",
+		"message": "Add Labels on Composite Keys",
+		"service": "minerva",
+		"details": {
+			"job_id": "e8ae46a7-a585-4c19-9cbd-233dbead7c67",
+			"job_name": "system_auto_add_labels_on_composite_keys",
+			"operation": "add_labels_on_composite_keys",
+			"operation_details": {
+				"result_message": "Keys already have the composite key label. So no key is updated."
+			}
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "sallyport",
+			"jti": "69b50ce2-a2e6-4b39-98ba-135b4f42b1d8",
+			"sub": "a8501b0c-8835-487f-81ec-b4d125c50347"
+		},
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "bca7ad64-a5c4-43c1-99a2-c9f68263fab3",
+		"record_type_id": "key-vault:AddLabelsOnCompositeKeys",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:49:07.582794107Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "d79f84fc-5e84-49b2-850d-e792b29e0c0c",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-02a1d42a-7279-47e0-9eb5-2eb5aa5786c6",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "5b7cae58-5420-4cfc-94b6-f833d3b1237e",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:49:07.576518612Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "d79f84fc-5e84-49b2-850d-e792b29e0c0c",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000037-f3bd2eb4-e978-4340-a216-2d77211b1919",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "b493f973-d135-4df2-81f3-f8517ab9cca7",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:48:08.928475338Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "d79f84fc-5e84-49b2-850d-e792b29e0c0c",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000007-d3b2ef1d-ff8e-4ed2-8373-4de9e0cec36f",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "ea38e7a0-b194-4642-b2c3-c6bd93c30a36",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:48:08.897375104Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "d79f84fc-5e84-49b2-850d-e792b29e0c0c",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000006-8ad7ca34-f4da-4277-adf6-e83ee1025451",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "7c2b7b10-45b1-4f3c-a79c-4ca3f9ef69df",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:47:07.534733387Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "a4158aae-45d6-4557-9c10-203eeb9a8875",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-907834a8-f7b4-4de3-89c7-802bd68d3387",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "c75a0775-6875-4df4-947e-1ca5ea7f3e1e",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:47:07.52704815Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "a4158aae-45d6-4557-9c10-203eeb9a8875",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000036-247f128f-ec55-4db5-b145-277032a3c533",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "e7cf5972-5b00-4792-9d3a-7a65b0d9f844",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:46:07.55324559Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "a4158aae-45d6-4557-9c10-203eeb9a8875",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-6833fe1f-7458-4ba2-aab1-ba832c321b81",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "d7fa22fd-dc62-47bd-b32f-9bfef5f40633",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:46:07.547081131Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "a4158aae-45d6-4557-9c10-203eeb9a8875",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000035-cb861c37-9eb6-4f2f-b1c8-890a048018a9",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "756f854c-21b1-4e7d-b3af-8a38e3c938f1",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:45:08.43600208Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "a4158aae-45d6-4557-9c10-203eeb9a8875",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-381a3f59-0478-4cf5-bebd-9786a897fe19",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "062ea8c1-d2c8-4a92-ba77-1e57a7eb5554",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:45:08.429420628Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "a4158aae-45d6-4557-9c10-203eeb9a8875",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000034-558b412b-5657-4f0b-847e-1eb81811df86",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "8d1e2571-0b12-4616-9c0e-cb5c0d878e58",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:44:07.542377732Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "a4158aae-45d6-4557-9c10-203eeb9a8875",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-4eb534d4-2f58-41ca-a20c-c9cc86b3a07d",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "602f5dcc-8b6c-4552-b27a-79bf05a30dbf",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:44:07.534348206Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "a4158aae-45d6-4557-9c10-203eeb9a8875",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000033-548c7c0e-a1d2-4637-a20f-f8444ffe9a19",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "c9d467b2-3a2f-4376-801e-e43778f432f1",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:43:07.599550747Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "a4158aae-45d6-4557-9c10-203eeb9a8875",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-cc8d4bf8-eaba-4636-9e0b-55fd837a5d1e",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "814d6f3f-5a45-499f-9b10-a64d0017596b",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:43:07.572846878Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "a4158aae-45d6-4557-9c10-203eeb9a8875",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000032-0ca5a950-f450-4b7f-b0cb-714e69846e3f",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "a614017f-f694-4645-9a6e-baf9298301cf",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:42:51.466409Z",
+		"severity": "info",
+		"message": "Execute job",
+		"service": "lazyboy",
+		"details": {
+			"id": "edf05ae3-0eeb-40bf-a420-c214847f8b8f",
+			"name": "system_auto_add_labels_on_composite_keys",
+			"operation": "add_labels_on_composite_keys"
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "sallyport",
+			"jti": "81b6c66c-fa9a-496f-b547-0fd5c23d6eb2",
+			"sub": "992e32ae-3cb7-4f77-bc2b-051dcf338369"
+		},
+		"requestId": "fb40d4d9-4e82-40b9-a5ce-dc8d97c0172b",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "82a40e46-aa6d-4a4f-b6d6-7a8720d86166",
+		"service_name": "scheduler"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:42:42.864175833Z",
+		"severity": "info",
+		"message": "Add Labels on Composite Keys",
+		"service": "minerva",
+		"details": {
+			"job_id": "87fa9613-7441-46ab-9924-ed7235e74e3b",
+			"job_name": "system_auto_add_labels_on_composite_keys",
+			"operation": "add_labels_on_composite_keys",
+			"operation_details": {
+				"result_message": "Keys already have the composite key label. So no key is updated."
+			}
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "sallyport",
+			"jti": "e53e3bba-df21-4a4f-ad96-2de67183e1d2",
+			"sub": "a8501b0c-8835-487f-81ec-b4d125c50347"
+		},
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "c3b783e0-a00e-4db9-8a3c-5ec3c2f19097",
+		"record_type_id": "key-vault:AddLabelsOnCompositeKeys",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:42:36.444235Z",
+		"severity": "info",
+		"message": "Get job config",
+		"service": "lazyboy",
+		"details": {
+			"id": "edf05ae3-0eeb-40bf-a420-c214847f8b8f",
+			"name": "system_auto_add_labels_on_composite_keys",
+			"operation": "add_labels_on_composite_keys"
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "sallyport",
+			"jti": "81b6c66c-fa9a-496f-b547-0fd5c23d6eb2",
+			"sub": "992e32ae-3cb7-4f77-bc2b-051dcf338369"
+		},
+		"requestId": "2e652189-4e2f-4862-8520-680be083fdfc",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "84f49c5d-29b6-4175-bc59-6200b61c04bd",
+		"service_name": "scheduler"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:42:08.34111326Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "8f071b5f-5ac7-4c32-ad5a-18b1c9ee5694",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-d10cd448-8080-4e6d-b2ca-7b39cdb4ed90",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "1a9217af-50c3-4029-9e39-ceb9d27280c0",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:42:08.334542743Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "8f071b5f-5ac7-4c32-ad5a-18b1c9ee5694",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000031-1a2d86f3-5ba5-4727-a5e2-6bfc8ec56b86",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "65d2c42f-e07b-4752-958a-27ca895eb1ce",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:41:07.557785662Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "8f071b5f-5ac7-4c32-ad5a-18b1c9ee5694",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000005-f6f1add5-83d6-4c0f-a797-6ca867b07fe9",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "94421525-4d96-4583-a8b5-978e762b6472",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:41:07.550534383Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "8f071b5f-5ac7-4c32-ad5a-18b1c9ee5694",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000027-5b963eae-9b2b-4b30-9d05-8c1317b740ed",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "0deeaedf-50bd-40a4-8d99-8a4f48998b29",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:40:07.613009992Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "8f071b5f-5ac7-4c32-ad5a-18b1c9ee5694",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000005-110bb123-4878-4708-90d2-f02adcae2331",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "685bfbf0-ba10-423b-9d71-88ff6d71f890",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:40:07.606010889Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "8f071b5f-5ac7-4c32-ad5a-18b1c9ee5694",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000026-6262f0bb-f650-469b-8108-f5f7a6b5cb26",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "2100984d-dc89-404f-8f9e-6f6d9e621c15",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:39:08.389009561Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "8f071b5f-5ac7-4c32-ad5a-18b1c9ee5694",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-5cad3dad-3f0c-4ff5-9bdb-c1bb2a6d02f7",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "3902265b-8ed1-4590-a3db-a6d280c2e84d",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:39:08.382656987Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "8f071b5f-5ac7-4c32-ad5a-18b1c9ee5694",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000030-e06b11fe-22dc-4a83-9124-0f796939ee90",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "6e7f0cd9-833e-4afd-a88a-d69be33543b3",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:38:07.594521248Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "8f071b5f-5ac7-4c32-ad5a-18b1c9ee5694",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-cd71a069-b73a-4be2-a243-6720bf45a61f",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "8d7fe5b1-9a21-4f86-ba8b-0385ebaf72f4",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:38:07.582843582Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "8f071b5f-5ac7-4c32-ad5a-18b1c9ee5694",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000029-1c87496f-2cc8-411f-a08b-5b6bc59850e0",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "6c542aba-9157-4f70-b226-045510fa1e54",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:37:07.643301271Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000005-a85e0e8a-91eb-45b8-9649-98638bba5bd5",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "f5558a04-89fa-4ab6-9ba5-dfe075b8ace7",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:37:07.636061397Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000025-fa05447a-593d-4335-8159-eddde7b753dd",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "5634943f-a978-40c6-8418-e81e6a58b5fb",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:36:19.229662742Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-ee28abfe-5b2c-4c86-b2fa-7de96268f642",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "3be98df6-403b-4c99-aefd-6efca5b96b11",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:36:19.218092655Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000028-abf42955-d342-4ac0-ada5-f2deac0c1085",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "77ab0b1d-5ad3-457c-892f-0e423da22552",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:36:14.230540562Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000005-422d0070-782c-42b5-92ff-542fdaa0a45c",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "75fca12a-d14d-4767-9fe1-89bdae089cda",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:36:14.220763902Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000024-e94bd072-feba-4bef-bb28-07dce75670e8",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "67e3451a-ed54-4d9b-8d60-d8f14e29dbe1",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:36:08.371099605Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000005-e66ed393-263f-4e2c-a07f-634628749098",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "969ac76c-39bf-4fca-895a-23c0f5257923",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:36:08.362970974Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000023-73f922f1-2656-4e68-a3dd-8230c0c9b789",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "0a0d7287-380a-4999-968d-907d0f559045",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:36:03.371305042Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-08dcb2a0-1983-4170-8f35-622077475036",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "a1cdbe58-b33c-4c71-8386-421798b79aca",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:36:03.362701127Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000026-bbc20de6-4059-4eda-9e85-135027458cf3",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "f307f887-1d05-4a30-867c-49b883dc8611",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:35:57.480386812Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-f0290a40-0309-4fcf-83f9-cabd5cb3d797",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "30f8a91c-38bf-4957-bec6-9ade9590efa8",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:35:57.469810745Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000025-0e0e1c6a-8e2a-4f42-81f9-b6d81b955ca9",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "4519f241-5c53-45b4-bb59-0cb0eaaf6d94",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:35:07.527455466Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-b765b596-76eb-46d2-93ba-59f3962613e5",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "930c5577-9f90-4a7a-ba4b-b124e3a9252c",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:35:07.520918643Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000024-fb864d2a-3468-48a4-a8d1-bb92725b49bc",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "50c42445-8c80-49ac-a9e0-63ab1bd01128",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:34:07.543524118Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-dfb64c61-8278-4f7a-8394-8b02c8113697",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "ee97e991-a6ba-4379-b712-4b040ddade0f",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:34:07.535264304Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000023-c9c97903-880e-45cb-a407-9886d5014de0",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "e947785d-c4f2-4e4c-8ab3-1507edebf001",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:33:25.097298523Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "24000003-91c079c6-4b4d-4e3b-a1ca-e24aff08ceb5",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "179c00ac-ea39-4cb0-be9f-df409c7e0784",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:33:25.086996387Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "24000002-d29ca9bd-82fe-4203-bdf0-aef55f8e823d",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "c0fba68a-d4fd-4655-99eb-9fc50e53fdc5",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:33:20.09303825Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-7ed7ebb9-2d06-480d-93a1-41b05d66d8d2",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "53912969-9625-488e-bb16-883f712ea41c",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:33:20.083679181Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000022-4184bf16-2566-460e-b462-2b9d52ad8ff5",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "5f63c289-a67b-494d-a493-81341d059458",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:33:15.142829195Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000005-16bb5d94-c437-4d7c-bcab-b76e56b2d9f5",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "7f1cba7d-2847-4b31-ab19-b33b0b374c4e",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:33:15.132169098Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000022-4b070050-824d-4175-9163-bf232efa1d4a",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "63d05f07-f038-4965-bd02-9a890415b250",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:33:08.697198485Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000005-860f713a-1966-45da-98b8-766a859381e7",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "a1fc461d-a8c3-415f-ba2d-5b410a598a29",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:33:08.669794896Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "302a837e-0dda-47bf-a69e-52f5b34ec291",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000021-c5a29b5b-5115-4fc5-9ac8-05c6716b5906",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "7e05a13c-e9c9-424c-8ed6-8b01ea805cc2",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:32:07.528891005Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-6668ede6-5ea7-42fd-bbf7-8381b596fdd6",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "bdfcdd69-38a1-4d46-a719-7d11093c9d99",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:32:07.522046265Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000021-d1eb1d5b-d6a9-4546-87cb-2eb1a5ec2e6a",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "6c420733-5644-4dec-ac0a-2025081e2afe",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:31:07.56826151Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000005-596acd70-707a-4570-a23c-b867ef5983e9",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "2a6ad0e7-7029-478f-a129-0159744ceae7",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:31:07.560754034Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000020-04fd4e6c-8c73-4484-9d35-299e69805837",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "567e7afd-cb1f-4944-86c4-8625a5e3c186",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:30:08.347972872Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000005-bb062ff9-e5fe-44a2-90d7-949175d83bc3",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "ed5a4dfa-954d-43bd-956b-7a8a536e7d67",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:30:08.341169805Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000019-98573e79-2f84-47df-a379-b09c1b4adf6f",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "76efe605-f9f1-4c92-b6f8-163ad1dca7b5",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:29:07.585875581Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000005-40b26d6e-2536-48e8-8fc0-7981617b9eca",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "c78eac4e-8522-4d43-a57d-3399408cffab",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:29:07.579289565Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000018-09797894-c7ae-4909-8346-0ffc1c9bee05",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "849767e1-4ec8-4483-b0e6-005104a00404",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:28:07.524481911Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-d9a91203-0bac-46a9-a54d-40a0af500d36",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "bd21442a-8893-4470-bacf-d886d18f382e",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:28:07.518563604Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000020-092496b4-ee0b-4bd7-8436-3db97a3c0c34",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "b9f1e876-612b-435a-929f-8307de3579d8",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:27:48.133924745Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-9b20c99f-caad-4180-acd2-24d8c81ec651",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "e23c32f7-fdae-446b-ab0d-011fcf1bedef",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:27:48.124377466Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "22000019-37e67195-d16b-45f2-9391-28f83f7200a5",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "9d7177b4-2164-4f82-bbc5-b1b5157d6214",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:27:43.14059421Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "6000005-9098c7d7-47a8-406a-9aa3-2ffcb4244bc7",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "831bd025-f079-4a28-a3a4-96550c5a87ae",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:27:43.130067746Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key.Hmac1",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "8000017-abd3e5cf-71de-4bf6-b18d-548d185862e5",
+		"client_ip": "10.152.22.6",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "7d4e6469-f69c-47fd-b2d4-6e943a8a58d4",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	},
+	{
+		"success": true,
+		"eventCreated": "2026-12-04T16:27:38.221123689Z",
+		"severity": "info",
+		"message": "Use Key",
+		"service": "minerva",
+		"details": {
+			"identifier": "FW.UAT.Key",
+			"version": 1
+		},
+		"source": "ctm-01.local.stg.cdectm",
+		"principal": {
+			"acc": "kylo",
+			"acct": "kylo:kylo:admin:accounts:kylo",
+			"iss": "kylo",
+			"jti": "0fa404c3-d867-4272-8ce0-da6a8c349168",
+			"sub": "local|c90ccec9-d55d-4cda-8f11-811c39d6caa4"
+		},
+		"requestId": "21000005-2c5f9354-80a0-4246-b8d6-a0d85aec9d4f",
+		"client_ip": "10.152.22.140",
+		"domain_id": "00000000-0000-0000-0000-000000000000",
+		"account": "kylo:kylo:admin:accounts:kylo",
+		"id": "340fe17d-945a-4a4b-b040-fac585b113b3",
+		"record_type_id": "key-vault:UseKey",
+		"service_name": "key-vault"
+	}
+]
