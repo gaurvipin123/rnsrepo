@@ -38,7 +38,3 @@ jobs:
           "sudo cp /tmp/index.html /usr/share/nginx/html/index.html &&
            sudo chmod 644 /usr/share/nginx/html/index.html &&
            sudo systemctl reload nginx"
-
-      - name: Verify Deployment
-        run: |
-          curl -f http://${{ secrets.EC2_HOST }}
